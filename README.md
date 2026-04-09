@@ -10,13 +10,16 @@ A lightweight, optimized PowerShell launcher that wraps the [WL Mouse Hub Web Ap
 
 ## Usage
 
-Simply run:
+Simply double click `WLMouse.exe` for a perfectly silent, native launch! 
 
+Alternatively, if you prefer Scripts, you can right-click `WLMouse.ps1` and choose **Run with PowerShell**.
+
+### Compiling from Source
+If you wish to re-compile the `.exe` yourself (for instance, if you change dimensions or arguments in the `.cs` file), run this command in your PowerShell terminal:
 ```powershell
-.\WLMouse.ps1
+& "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /target:winexe /out:WLMouse.exe /win32icon:WLMouse.ico WLMouse.cs
 ```
-
-Right-click `WLMouse.ps1`, choose **Run with PowerShell**, or create a shortcut to it for seamless Desktop integration. You can use the provided `WLMouse.ico` for the shortcut icon!
+This natively compiles the C# wrapper with the exact bundled icon and zero external dependencies!
 
 ## How it works
 
