@@ -1,5 +1,8 @@
 # WL Mouse Hub - Web App Wrapper
 
+> [!WARNING]
+> **DEPRECATED**: This repository has been archived and generalized! 
+> If you are looking to wrap a Web App in a native desktop executable, please use the master template repository: [Anti-Web-App](https://github.com/winters27/Anti-Web-App). It contains the full source code and a tutorial to compile a wrapper for *any* URL.
 A lightweight, optimized PowerShell launcher that wraps the [WL Mouse Hub Web App](https://gm.wlmouse.gg/) into a standalone desktop application window using Microsoft Edge's App Mode (`--app`), removing the browser interface without needing the overhead of Electron or Tauri.
 
 ## Motivation
