@@ -2,6 +2,9 @@
 
 A lightweight, optimized PowerShell launcher that wraps the [WL Mouse Hub Web App](https://gm.wlmouse.gg/) into a standalone desktop application window using Microsoft Edge's App Mode (`--app`), removing the browser interface without needing the overhead of Electron or Tauri.
 
+## Motivation
+The main use case for this project is simply because I dislike having to open an entire Edge or Chrome browser just to use gaming web apps. It is far more convenient to have a native executable shortcut. This is especially useful for users who use browsers like Zen (a Firefox fork) as their daily driver over Chromium-based browsers, but still want to leverage the `msedge` engine natively bundled within Windows as a clean, hidden backend wrapper.
+
 ## Features & Optimizations over Akitsu-Web-App
 
 - **Zero-Dependency Native Feel**: Creates a standalone desktop window entirely separate from your Edge browsing sessions via Windows native P/Invoke.
